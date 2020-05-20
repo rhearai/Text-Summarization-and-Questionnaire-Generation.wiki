@@ -1,4 +1,3 @@
-# Text Summarization and Questionnaire Generation
 
 ## Description
 This web application lets the user input a text document, generates a concise summary out of it and generates a set of questions as selected by the user. A audio version of the summarized text is generated as well.
